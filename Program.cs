@@ -160,6 +160,61 @@ namespace RobotCleaner
     }
   }
 
+  public class SpiralStrategy : IStrategy
+  {
+    public void Clean(Robot robot)
+    {
+      int[,] directions = new int[,] {
+        { 1, 0 },
+        { 0, 1 },
+        { -1, 0 },
+        { 0, -1 }
+        };
+
+      int nextDirection = 0;
+
+      int segmentLength = 1;
+      int counter = 0;
+
+      while (robot.Map.IsInBounds(robot.X, robot.Y) && !robot.Map.IsObstacle(robot.X, robot.Y))
+      {
+        int stepsTaken = 0;
+
+        while (true)
+        {
+          if (stepsTaken == segmentLength)
+          {
+            nextDirection++;
+            counter++;
+            if (nextDirection > 3)
+            {
+              nextDirection = 0;
+            }
+
+            if (counter % 2 == 0)
+            {
+              segmentLength++;
+            }
+            break;
+          }
+
+          int newX = robot.X + directions[nextDirection, 0];
+          int newY = robot.Y + directions[nextDirection, 1];
+          if (robot.Move(newX, newY))
+          {
+            stepsTaken++;
+            robot.CleanCurrentSpot();
+          }
+          else
+          {
+            return;
+          }
+        }
+
+      }
+    }
+  }
+
 
   public class Program
   {
