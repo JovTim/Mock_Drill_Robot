@@ -1,0 +1,14 @@
+C:\Users\jovan\Documents\C#\mock_drill_robot\robot\bin\Debug\net8.0\robot.exe
+C:\Users\jovan\Documents\C#\mock_drill_robot\robot\bin\Debug\net8.0\robot.deps.json
+C:\Users\jovan\Documents\C#\mock_drill_robot\robot\bin\Debug\net8.0\robot.runtimeconfig.json
+C:\Users\jovan\Documents\C#\mock_drill_robot\robot\bin\Debug\net8.0\robot.dll
+C:\Users\jovan\Documents\C#\mock_drill_robot\robot\bin\Debug\net8.0\robot.pdb
+C:\Users\jovan\Documents\C#\mock_drill_robot\robot\obj\Debug\net8.0\robot.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jovan\Documents\C#\mock_drill_robot\robot\obj\Debug\net8.0\robot.AssemblyInfoInputs.cache
+C:\Users\jovan\Documents\C#\mock_drill_robot\robot\obj\Debug\net8.0\robot.AssemblyInfo.cs
+C:\Users\jovan\Documents\C#\mock_drill_robot\robot\obj\Debug\net8.0\robot.csproj.CoreCompileInputs.cache
+C:\Users\jovan\Documents\C#\mock_drill_robot\robot\obj\Debug\net8.0\robot.dll
+C:\Users\jovan\Documents\C#\mock_drill_robot\robot\obj\Debug\net8.0\refint\robot.dll
+C:\Users\jovan\Documents\C#\mock_drill_robot\robot\obj\Debug\net8.0\robot.pdb
+C:\Users\jovan\Documents\C#\mock_drill_robot\robot\obj\Debug\net8.0\robot.genruntimeconfig.cache
+C:\Users\jovan\Documents\C#\mock_drill_robot\robot\obj\Debug\net8.0\ref\robot.dll
