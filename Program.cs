@@ -160,6 +160,28 @@ namespace RobotCleaner
     }
   }
 
+  public class PerimeterHuggerStrategy : IStrategy
+  {
+    public void Clean(Robot robot)
+    {
+      while (robot.Move(robot.X + 1, robot.Y))
+      {
+        robot.CleanCurrentSpot();
+      }
+      while (robot.Move(robot.X, robot.Y + 1))
+      {
+        robot.CleanCurrentSpot();
+      }
+      while (robot.Move(robot.X - 1, robot.Y))
+      {
+        robot.CleanCurrentSpot();
+      }
+      while (robot.Move(robot.X, robot.Y - 1))
+      {
+        robot.CleanCurrentSpot();
+      }
+    }
+  }
 
   public class Program
   {
@@ -169,18 +191,12 @@ namespace RobotCleaner
       Console.WriteLine("Initialize robot");
 
 
-      IStrategy some_strategy = new SomeStrategy();
+      IStrategy strategy = new PerimeterHuggerStrategy();
 
       Map map = new Map(20, 10);
 
-      map.AddDirt(5, 3);
-      map.AddDirt(10, 8);
-      map.AddObstacle(2, 5);
-      map.AddObstacle(12, 1);
-      map.Display(11, 8);
-
-      Robot robot = new Robot(map, some_strategy);
-      robot.Move(10, 5);
+      Robot robot = new Robot(map, strategy);
+      robot.Move(0, 0);
 
       robot.StartCleaning();
 
